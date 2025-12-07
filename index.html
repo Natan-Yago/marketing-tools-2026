@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Tools Summary</title>
+    
+    <!-- 
+        MARKETO INSTRUCTIONS:
+        1. Upload 'style.css' to Marketo Design Studio -> Images/Files.
+        2. Replace 'style.css' below with the public URL provided by Marketo.
+    -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Marketing Tools Summary</h1>
+            <p class="header-subtitle">A curated collection of AI-powered tools for marketing teams</p>
+        </header>
+
+        <!-- Summary Section -->
+        <section class="summary-section">
+            <h2>Quick Summary</h2>
+            <div class="summary-stats">
+                <div class="stat-card">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">Tools</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="total-cost">$0</span>
+                    <span class="stat-label">Total Monthly</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="annual-cost">$0</span>
+                    <span class="stat-label">Annual Cost</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">7</span>
+                    <span class="stat-label">Categories</span>
+                </div>
+            </div>
+            <div class="summary-table-wrapper">
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th class="checkbox-col"><input type="checkbox" id="select-all" checked></th>
+                            <th>Tool</th>
+                            <th>Category</th>
+                            <th>Recommended Plan</th>
+                            <th>Cost</th>
+                        </tr>
+                    </thead>
+                    <tbody id="summary-table-body">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="tools-section">
+            <h2>All Tools</h2>
+            <div id="tools-grid" class="tools-grid">
+                <!-- Cards will be injected here by JavaScript -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal Structure -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal">
+            <button id="close-btn" class="close-btn">&times;</button>
+            
+            <div class="modal-header">
+                <h2 id="modal-title" class="modal-title">Tool Name</h2>
+                <div class="modal-meta">
+                    <span id="modal-category">Category</span>
+                    <span>•</span>
+                    <span id="modal-plan">Plan</span>
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-summary" id="modal-summary"></div>
+                
+                <h3>Key Features</h3>
+                <ul id="modal-features" class="features-list">
+                    <!-- Features injected here -->
+                </ul>
+
+                <div id="modal-ai-features-section" class="ai-features-section" style="display: none;">
+                    <h3>AI Features</h3>
+                    <ul id="modal-ai-features" class="features-list">
+                        <!-- AI Features injected here -->
+                    </ul>
+                </div>
+
+                <div id="modal-impact-section" class="impact-section">
+                    <h3>Marketing Impact</h3>
+                    <ul id="modal-impact" class="features-list impact-list">
+                        <!-- Impact injected here -->
+                    </ul>
+                </div>
+
+                <div class="pricing-section">
+                    <h3>Full Pricing</h3>
+                    <table class="pricing-table" id="modal-pricing-table">
+                        <thead>
+                            <tr>
+                                <th>Plan</th>
+                                <th>Cost</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody id="modal-pricing-body">
+                            <!-- Pricing injected here -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a id="modal-docs" href="#" target="_blank" class="docs-btn">Documentation</a>
+                <a id="modal-link" href="#" target="_blank" class="visit-btn">Visit Website</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 
+        MARKETO INSTRUCTIONS:
+        1. Upload 'data.js' and 'script.js' to Marketo Design Studio -> Images/Files.
+        2. Replace the src attributes below with the public URLs provided by Marketo.
+        
+        Alternatively, you can paste the content of these files directly inside <script> tags here.
+    -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
